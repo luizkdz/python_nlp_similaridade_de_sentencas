@@ -221,6 +221,8 @@ def process_csv(arquivo, tema):
 
     return similar_df, nome_arquivo
 
-print(process_csv(url, 'entrega'))
+df, arquivo = process_csv(url,'entrega')
+
+print(df)
 
 
